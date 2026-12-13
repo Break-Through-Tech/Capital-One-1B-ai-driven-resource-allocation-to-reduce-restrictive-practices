@@ -12,7 +12,7 @@
 |------------------|---------------|--------------------------------------------------------------------------|
 |    | @   | Data exploration, visualization, overall project coordination            |
 | Jordan Ramirez   | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
+| Sophia Siraj     | @SStar2  | Cleaned and standardized suspension and expulsion datasets, merged 4 years of CRDC data, developed and evaluated an XGBoost model, contributed to project planning deliverables, created and presented final presentation content                 |
 | Priya Mehta      | @pmehta       | Model selection, hyperparameter tuning, model training and optimization  |
 | Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
 
