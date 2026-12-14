@@ -13,7 +13,7 @@ Break Through Tech AI Studio · Host company: Capital One · Fall 2026
 | Sophia Siraj | @SStar2 | Suspension and expulsion data preparation, XGBoost modeling, final presentation (final thoughts and takeaways) |
 | Joanna Gutierrez | @[handle] | School support and referrals/arrests data preparation, XGBoost modeling, final presentation (data and modeling slides) |
 | Hanna Gibrel-Ali | @[handle] | Harassment/bullying and offenses data preparation, XGBoost modeling |
-| Mahkei Romero | @[handle] | COVID indicator and justice facility data preparation, Random Forest modeling, final presentation |
+| Mahkei Romero | @MRome24 | COVID indicator and justice facility data preparation, Random Forest modeling, final presentation |
 | Bernardo Xie | @[handle] | Enrollment and transfers data preparation, Random Forest modeling |
 | Kaylin Platt | @[handle] | Random Forest modeling, final presentation (introduction and overview) |
 
